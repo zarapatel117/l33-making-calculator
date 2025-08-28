@@ -11,8 +11,73 @@ body{
 #calculator{
     width: 320px;
     height: 520px;
+    margin: 0 auto;
+    top: 20px;
     background-color: rgb(154, 26, 208);
     position: relative;
     border-radius: 5px;
     box-shadow: 0 4px 8px 0 rgba(red, green, blue, alpha);
+}
+#keyboard{
+    height: 400px;
+    padding-top: 100px;
+}
+.operator, .empty, .number{
+    width: 50px;
+    height: 50px;
+    margin: 15px;
+    float: left;
+    border-radius: 50%;
+    border-width: 0;
+    font-weight: bold;
+    font-size: 15px;
+}
+.number, .empty{
+    background-color: darksalmon;
+}
+.number, .operator{
+    cursor: pointer;
+}
+.operator:active, .number:active{
+    font-size: 13px;
+}
+.operator:focus, .number:focus, .empty:focus{
+    outline: 0;
+}
+#result{
+    height: 120px;
+}
+#history{
+    text-align: right;
+    height: 20px;
+    margin: 0 20px;
+    padding-top: 20px;
+    font-size: 15px;
+    color: darkorchid;
+}
+#output{
+    text-align: right;
+    height: 60px;
+    margin: 10px 20px;
+    font-size: 30px;
+}
+button:nth-child(4){
+    font-size: 20px;
+    background-color: darkred;
+}
+button:nth-child(8){
+    font-size: 20px;
+    background-color: hotpink;
+}
+button:nth-child(12){
+    font-size: 20px;
+    background-color: blue;
+}
+button:nth-child(16){
+    font-size: 20px;
+    background-color:violet;
+}
+button:nth-child(20){
+    font-size: 20px;
+    background-color:purple;
 }
