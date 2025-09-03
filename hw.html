@@ -1,47 +1,9 @@
 <!DOCTYPE html>
-<html >
+<html lang="en">
 <head>
+  <meta charset="UTF-8">
   <title>Bank App - Income & Expense Tracker</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      background: #f4f4f4;
-      text-align: center;
-      padding: 30px;
-    }
-    h1 {
-      color: #333;
-    }
-    .container {
-      max-width: 400px;
-      margin: auto;
-      background: #fff;
-      padding: 20px;
-      border-radius: 10px;
-      box-shadow: 0 0 10px rgba(0,0,0,0.1);
-    }
-    input, select, button {
-      margin: 10px;
-      padding: 10px;
-      width: 80%;
-    }
-    ul {
-      list-style: none;
-      padding: 0;
-    }
-    li {
-      padding: 8px;
-      margin: 5px 0;
-      border-radius: 5px;
-    }
-    .income { background: #c8f7c5; }
-    .expense { background: #f7c5c5; }
-    .balance {
-      font-size: 20px;
-      font-weight: bold;
-      margin-top: 15px;
-    }
-  </style>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <h1>Bank App</h1>
@@ -61,34 +23,6 @@
     <div class="balance" id="balance">Balance: ₹0</div>
   </div>
 
-  <script>
-    let balance = 0;
-    function addTransaction() {
-      const desc = document.getElementById('desc').value;
-      const amount = parseFloat(document.getElementById('amount').value);
-      const type = document.getElementById('type').value;
-
-      if (desc === "" || isNaN(amount)) {
-        alert("Please enter description and amount!");
-        return;
-      }
-
-      const li = document.createElement("li");
-      li.textContent = `${desc} - ₹${amount}`;
-      if (type === "income") {
-        li.classList.add("income");
-        balance += amount;
-      } else {
-        li.classList.add("expense");
-        balance -= amount;
-      }
-      document.getElementById("list").appendChild(li);
-
-      document.getElementById("balance").textContent = "Balance: ₹" + balance;
-
-      document.getElementById("desc").value = "";
-      document.getElementById("amount").value = "";
-    }
-  </script>
+  <script src="script.js"></script>
 </body>
 </html>
